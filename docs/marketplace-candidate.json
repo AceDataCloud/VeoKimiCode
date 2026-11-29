@@ -1,0 +1,12 @@
+{
+  "version": "2",
+  "plugins": [
+    {
+      "id": "veo-by-ace",
+      "displayName": "Veo by Ace Data Cloud",
+      "version": "0.1.0",
+      "description": "Create Veo videos from text or frames and retrieve the original task.",
+      "source": "https://github.com/AceDataCloud/VeoKimiCode/tree/feat/native-veo-plugin-20261130"
+    }
+  ]
+}
